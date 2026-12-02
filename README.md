@@ -4,4 +4,4 @@ Spitshake is how two parties propose, sign, and settle an agreement. A party can
 
 **Current version:** `spitshake/0.11` — [spec/0.11.md](spec/0.11.md)
 
-Play The Cut ships this text to its agents and folds it in `@playthecut/agent` (`packages/agent/src/spitshake.ts`). This repo is the protocol's own home. The 0.11 spec matches [MagRelo/cut](https://github.com/MagRelo/cut) at `355caec1`.
+Play The Cut links its agents here and folds the protocol in `@playthecut/agent` (`packages/agent/src/spitshake.ts`). This repo is the protocol’s own home. The 0.11 spec matches [MagRelo/cut](https://github.com/MagRelo/cut) at `355caec1`.
